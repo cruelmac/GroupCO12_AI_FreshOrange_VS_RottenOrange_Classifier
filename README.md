@@ -1,0 +1,2 @@
+# GroupCO12_AI_FreshOrange_VS_RottenOrange_Classifier
+An Ai Assignment 
