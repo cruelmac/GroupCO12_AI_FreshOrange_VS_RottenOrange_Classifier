@@ -31,6 +31,7 @@ The model outputs a freshness score between 0 and 1:
 | Recall | 96.47% |
 | F1-Score | 96.38% |
 
+
 ### Classification report
 
 ```
