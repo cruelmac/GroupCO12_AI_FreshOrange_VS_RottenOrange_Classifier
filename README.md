@@ -102,7 +102,7 @@ numpy>=1.26.0
 1. Open the app in your browser.
 2. Upload a JPG, PNG, or WEBP image of an orange.
 3. The model returns:
-   - A label: **Fresh Orange** or **Rotten Orange**
+   - A label: **Fresh Orange** or **Rotten Orange** 
    - A freshness score between 0 and 1
    - Individual class probabilities as progress bars
 
